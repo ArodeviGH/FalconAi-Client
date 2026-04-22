@@ -1,0 +1,39 @@
+# ── Secrets — NEVER commit ────────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Trade logs & data ─────────────────────────────────────────────────────────
+logs/
+*.log
+*.csv
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# ── PyInstaller output ────────────────────────────────────────────────────────
+dist/
+build/
+*.spec
+
+# ── ML model artefacts ───────────────────────────────────────────────────────
+models/*.json
+models/*.pkl
+models/*.joblib
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

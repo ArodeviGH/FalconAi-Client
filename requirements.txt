@@ -1,0 +1,11 @@
+# Pinned ranges for reproducible installs; bump intentionally when testing upgrades.
+websockets>=12.0,<16
+python-dotenv>=1.0,<2
+pydantic>=2.0,<3
+pydantic-settings>=2.0,<3
+httpx>=0.27,<1
+py-clob-client>=0.19,<1
+flask>=3.0,<4
+flask-cors>=4.0,<6
+pandas>=2.0,<3
+colorlog>=6.8,<7
